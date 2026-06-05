@@ -1,0 +1,45 @@
+# Composer
+/vendor/
+composer.lock
+
+# Composer PHAR
+composer.phar
+
+# Environment files
+.env
+.env.*
+
+# Logs and temporary files
+logs/
+*.log
+tmp/
+cache/
+storage/
+
+# PHPUnit
+coverage/
+phpunit.xml
+phpunit.xml.dist
+
+# Build artifacts
+*.phar
+
+# IDEs and editors
+/.idea/
+/.vscode/
+*.sublime-workspace
+*.sublime-project
+
+# Node
+node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Public uploads / storage (adjust if you commit uploads)
+public/uploads/
+public/storage/
+
+# Ignore user-specific files
+*.local
