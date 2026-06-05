@@ -43,3 +43,13 @@ public/storage/
 
 # Ignore user-specific files
 *.local
+
+# Database
+# Ignore local database files (SQLite, DB files)
+/database/*.sqlite
+/database/*.sqlite3
+/database/*.db
+/database/*.db3
+/database/*.sqlite*
+
+
